@@ -1,0 +1,25 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+
+# AWS credentials and config
+*.pem
+.env
+.env.local
+.env.*.local
+.aws/
+
+# Serverless / SAM / CDK build artifacts
+.serverless/
+.sst/
+.cdk.out/
+build/
+dist/
+tmp/
+
+# IDEs and editors
+.DS_Store
+
+# Logs
+logs/
+*.log
